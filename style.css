@@ -1,0 +1,423 @@
+
+/* ================= RESET ================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+/* ================= BODY GENERAL ================= */
+
+body{
+    color:white;
+
+    background:
+    linear-gradient(rgba(0,0,0,.75), rgba(0,0,0,.85)),
+    url("fondo-P.jpeg");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    background-attachment:fixed;
+}
+
+/* ================= HEADER ================= */
+
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:20px 8%;
+
+    background:rgba(0,0,0,.6);
+    backdrop-filter:blur(10px);
+
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo h1{
+    color:#00e5ff;
+}
+
+.logo p{
+    color:#cbd5e1;
+}
+
+.menu{
+    display:flex;
+    gap:15px;
+    list-style:none;
+    align-items:center;
+}
+
+.menu a{
+    text-decoration:none;
+    color:white;
+    transition:.3s;
+}
+
+.menu a:hover{
+    color:#00e5ff;
+}
+
+/* ================= BOTONES HEADER ================= */
+
+.btn-login{
+    border:1px solid #00e5ff;
+    padding:8px 16px;
+    border-radius:10px;
+}
+
+.btn-registro{
+    background:#00e5ff;
+    color:black !important;
+    padding:8px 16px;
+    border-radius:10px;
+    font-weight:600;
+}
+
+/* ================= HERO ================= */
+
+.hero{
+    height:85vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero-content{
+    max-width:800px;
+}
+
+.hero h2{
+    font-size:3.2rem;
+}
+
+.hero p{
+    margin-top:15px;
+    color:#cbd5e1;
+}
+
+.btn-principal{
+    display:inline-block;
+    margin-top:25px;
+    padding:15px 30px;
+
+    background:#00e5ff;
+    color:black;
+
+    font-weight:bold;
+    border-radius:10px;
+    text-decoration:none;
+}
+
+/* ================= PRODUCTOS ================= */
+
+.productos{
+    padding:80px 8%;
+}
+
+.titulo-seccion{
+    text-align:center;
+    font-size:2.5rem;
+    margin-bottom:40px;
+}
+
+.tienda-contenedor{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.producto-tarjeta{
+    background:rgba(17,24,39,.88);
+    padding:25px;
+    border-radius:18px;
+    text-align:center;
+
+    backdrop-filter:blur(10px);
+
+    transition:.3s;
+}
+
+.producto-tarjeta:hover{
+    transform:translateY(-10px);
+}
+
+.emoji-foto{
+    font-size:4rem;
+    margin-bottom:10px;
+}
+
+.precio{
+    display:block;
+    margin:15px 0;
+    color:#00ff88;
+    font-size:1.4rem;
+    font-weight:bold;
+}
+
+/* BOTON COMPRA */
+
+.btn-comprar{
+    display:block;
+    width:100%;
+    padding:12px;
+
+    border:none;
+    border-radius:10px;
+
+    background:linear-gradient(90deg,#00e5ff,#00ff88);
+
+    color:black;
+    font-weight:bold;
+    text-decoration:none;
+
+    cursor:pointer;
+}
+
+/* ================= BENEFICIOS ================= */
+
+.beneficios{
+    padding:70px 8%;
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.beneficio{
+    width:250px;
+    background:rgba(255,255,255,.08);
+    padding:25px;
+    border-radius:15px;
+    text-align:center;
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+    text-align:center;
+    padding:25px;
+    background:rgba(0,0,0,.6);
+}
+
+/* ================= LOGIN ================= */
+
+.login-body,
+.contenedor-form{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.login-card,
+.form-card{
+    width:380px;
+
+    padding:35px;
+
+    background:rgba(17,24,39,.92);
+
+    border-radius:20px;
+
+    text-align:center;
+
+    backdrop-filter:blur(12px);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    box-shadow:0 0 35px rgba(0,229,255,.25);
+
+    animation:fadeIn .5s ease;
+}
+
+/* TITULOS LOGIN/REGISTER */
+
+.login-card h1,
+.form-card h1{
+    color:#00e5ff;
+    margin-bottom:10px;
+}
+
+.login-card h2,
+.form-card h2{
+    margin-bottom:20px;
+}
+
+/* INPUTS */
+
+.login-card input,
+.form-card input{
+    width:100%;
+    padding:12px;
+    margin:8px 0;
+
+    border:none;
+    border-radius:10px;
+
+    background:#111827;
+    color:white;
+}
+
+/* BOTONES LOGIN/REGISTER */
+
+.login-card button,
+.form-card button{
+    width:100%;
+    padding:12px;
+
+    border:none;
+    border-radius:10px;
+
+    background:linear-gradient(90deg,#00e5ff,#00ff88);
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    margin-top:10px;
+
+    transition:.3s;
+}
+
+.login-card button:hover,
+.form-card button:hover{
+    transform:scale(1.05);
+}
+
+/* LINKS */
+
+.login-card a,
+.form-card a{
+    color:#00e5ff;
+    text-decoration:none;
+}
+
+.volver{
+    display:block;
+    margin-top:15px;
+    color:#cbd5e1;
+}
+
+/* ================= PRODUCT PAGES ================= */
+
+body.product-page{
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.product-card{
+    width:420px;
+
+    padding:35px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    background:rgba(17,24,39,.92);
+
+    backdrop-filter:blur(12px);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    box-shadow:0 0 35px rgba(0,229,255,.25);
+
+    animation:fadeIn .5s ease;
+}
+
+.product-card h1{
+    color:#00e5ff;
+}
+
+.product-card p{
+    color:#cbd5e1;
+}
+
+.price{
+    font-size:2rem;
+    color:#00ff88;
+    margin:15px 0;
+    font-weight:700;
+}
+
+.stock.green{
+    color:#00ff88;
+    font-weight:600;
+}
+
+.stock.red{
+    color:#ff3b3b;
+    font-weight:600;
+}
+
+.buy-btn{
+    width:100%;
+    padding:14px;
+
+    border:none;
+    border-radius:12px;
+
+    background:linear-gradient(90deg,#00e5ff,#00ff88);
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.buy-btn:hover{
+    transform:scale(1.05);
+}
+
+.back{
+    display:block;
+    margin-top:15px;
+
+    color:#00e5ff;
+    text-decoration:none;
+}
+
+/* ================= ANIMATION ================= */
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:768px){
+
+    .hero h2{
+        font-size:2.2rem;
+    }
+
+    .header{
+        flex-direction:column;
+        gap:10px;
+    }
+}
